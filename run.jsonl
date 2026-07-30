@@ -1,0 +1,20 @@
+{"type": "incoming", "chat_id": 1277802734, "text": "give me 15 percent of 200", "timestamp": 1785421592.7559993}
+{"type": "outgoing", "chat_id": 1277802734, "text": "{\"input\": 200, \"percent\": 15, \"result\": 30, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785421617.8231382}
+{"type": "incoming", "chat_id": 1277802734, "text": "tell me a daddy joke", "timestamp": 1785423555.594375}
+{"type": "outgoing", "chat_id": 1277802734, "text": "{\"joke\": \"Why did the scarecrow win an award? Because he was outstanding in his field.\", \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785423565.7904015}
+{"type": "incoming", "chat_id": 1277802734, "text": "What is 17 * 23? Reply with ONLY a JSON object like {\"value\": <number>}", "timestamp": 1785423616.9471393}
+{"type": "outgoing", "chat_id": 1277802734, "text": "{\"value\": 391, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785423621.005428}
+{"type": "incoming", "chat_id": 1277802734, "text": "Compute the population standard deviation of 2, 4, 4, 4, 5, 5, 7, 9, rounded to 4 decimal places. Reply with ONLY this JSON object and nothing else: {\"answer\": {\"sd\": <number>}, \"log_url\": \"<public wget-able URL to your agent's JSONL log>\"}", "timestamp": 1785423671.3547952}
+{"type": "outgoing", "chat_id": 1277802734, "text": "{\"answer\": {\"sd\": 2.0}, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785423693.1107686}
+{"type": "incoming", "chat_id": 1277802734, "text": "Multiply each of 10, 20, 30 by 1.05 and round to 2 decimals, keeping the original order. Reply with ONLY a JSON object like {\"values\": [<numbers>]}", "timestamp": 1785423714.765065}
+{"type": "outgoing", "chat_id": 1277802734, "text": "{\"values\": [10.5, 21.0, 31.5], \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785423724.3887317}
+{"type": "incoming", "chat_id": 1277802734, "text": "For the numbers 3, 7, 2, 9, 4, report the mean and the maximum, rounded to 2 decimal places. Reply with ONLY this JSON object and nothing else: {\"stats\": {\"mean\": <number>, \"max\": <number>}}", "timestamp": 1785423732.7925656}
+{"type": "outgoing", "chat_id": 1277802734, "text": "{\"stats\": {\"mean\": 5.0, \"max\": 9.0}, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785423738.21361}
+{"type": "incoming", "chat_id": 1277802734, "text": "Fetch https://api.github.com/repos/octocat/Hello-World and report the repository's numeric \"id\" field. Reply with ONLY a JSON object like {\"id\": <number>}", "timestamp": 1785423873.4579618}
+{"type": "outgoing", "chat_id": 1277802734, "text": "{\"id\": 1296269, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785423879.996756}
+{"type": "incoming", "chat_id": 1277802734, "text": "I am going to give you some numbers, then ask a question about them.", "timestamp": 1785423925.0801961}
+{"type": "incoming", "chat_id": 1277802734, "text": "The numbers are 4, 8, 15, 16, 23, 42.", "timestamp": 1785424045.3374035}
+{"type": "incoming", "chat_id": 1277802734, "text": "What is their median? Reply with ONLY this JSON object and nothing else: {\"answer\": {\"median\": <number>}, \"log_url\": \"<public wget-able URL>\"}", "timestamp": 1785424064.4933696}
+{"type": "outgoing", "chat_id": 1277802734, "text": "{\"answer\": {\"median\": 15.5}, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785424070.2232864}
+{"type": "incoming", "chat_id": 1277802734, "text": "How many of these numbers are even: 3, 4, 5, 6, 7, 8, 9, 10? Reply with ONLY a JSON object like {\"count\": <number>}", "timestamp": 1785424097.776777}
+{"type": "outgoing", "chat_id": 1277802734, "text": "{\"count\": 4, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785424102.6313012}
